@@ -13,6 +13,6 @@ game in Python and Pygame.
 ## Skills
 Python · C (learning) · Git · Telegram Bot API · Pygame · Folium / maps
 ## Teaching
-I run a YouTube channel with Python lessons for 5th–6th graders:[YouTube channel](https://youtube.com)
+I run a YouTube channel with Python lessons for 5th–6th graders:[YouTube channel](https://www.youtube.com/@CodeV1SI0N)
 ## Outside coding
 Karate (1st Dan black belt, volunteer youth referee) · chess
