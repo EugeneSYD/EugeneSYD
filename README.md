@@ -9,7 +9,7 @@ Kyiv (Python, Folium, CSV data).
 Telegram bot for my class: schedule, homework, textbooks.
 - **[Tamagochi](https://github.com/EugeneSYD/Tamagochi)** – a virtual pet
 game in Python and Pygame.
-- **[python-mini-projects](EugeneSYD/Eugene)** – small Python programs I wrote while learning.
+- **[python-mini-projects](https://github.com/EugeneSYD/Eugene)** – small Python programs I wrote while learning.
 ## Skills
 Python · C (learning) · Git · Telegram Bot API · Pygame · Folium / maps
 ## Teaching
